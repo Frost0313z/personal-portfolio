@@ -3,19 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Drako_Dev 포트폴리오</title>
-  <meta name="description" content="게임을 만들고, 데이터를 읽고, AI에게 일을 가르치는 Drako_Dev의 포트폴리오입니다.">
+  <title>두승현 · 사업PM 포트폴리오</title>
+  <meta name="description" content="누군가의 인생게임을 만들고 싶은 사업PM 지원자 두승현의 포트폴리오입니다.">
   <link rel="icon" href="images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gasoek+One&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
-  <!-- 테마만은 화면을 그리기 전에 정한다. defer 파일에 두면 다크 모드에서 밝은 화면이 번쩍인다. -->
-  <script>
-    document.documentElement.dataset.theme =
-      localStorage.getItem('theme') ??
-      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  </script>
   <script src="js/stage.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
@@ -25,16 +16,14 @@
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#hero">Drako_Dev</a>
       <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
         <ul>
           <li><a href="#about">소개</a></li>
-          <li><a href="#skills">기술</a></li>
+          <li><a href="#skills">역량</a></li>
           <li><a href="#projects">프로젝트</a></li>
           <li><a href="#contact">연락하기</a></li>
         </ul>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button">밤 모드</button>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기">
         <span></span><span></span><span></span>
       </button>
@@ -45,10 +34,10 @@
     <section class="scene hero" id="hero" data-scene="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
         <div class="hero-text">
-          <h1 id="hero-title">안녕하세요,<br>Drako_Dev입니다.</h1>
+          <h1 id="hero-title">안녕하세요,<br>사업PM 지원자<br>두승현입니다.</h1>
           <p class="hero-line">
-            <span class="sr-only">게임을 만들고, 데이터를 읽고, AI에게 일을 가르칩니다.</span>
-            <span aria-hidden="true"><span id="typed">게임을 만들고, 데이터를 읽고, AI에게 일을 가르칩니다.</span><span class="untyped" id="untyped"></span></span>
+            <span class="sr-only">누군가의 인생게임을 만든다는 목표 하나로, 넘어져도 다시 배우며 나아갑니다.</span>
+            <span aria-hidden="true"><span id="typed">누군가의 인생게임을 만든다는 목표 하나로, 넘어져도 다시 배우며 나아갑니다.</span><span class="untyped" id="untyped"></span></span>
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">프로젝트 보기</a>
@@ -66,12 +55,18 @@
       <div class="container split">
         <div class="split-text">
           <h2 id="about-title" class="reveal">소개</h2>
-          <p class="reveal">2025년에는 C#과 Unity로 게임을 만들었습니다. 일주일 동안 팀으로 TextRPG를 완성했고, 이어서 메타버스 과제를 만들었습니다.</p>
-          <p class="reveal">2026년에는 코디세이에서 데이터 분석과 웹을 배우고 있습니다. 대전 82개 행정동의 상권을 지도로 보여 주는 AI 분석 도구와, 냉장고에 있는 재료로 요리를 추천하는 서비스를 만들어 배포했습니다.</p>
-          <p class="reveal">AI와 일하다 같은 지시를 두 번 하게 되면, 세 번째부터는 절차로 만듭니다. 그렇게 모은 Claude Code 스킬을 GitHub에 공개해 두었습니다.</p>
+          <p class="reveal">원신에 2년을 빠져 지내며 게임 하나가 사람에게 얼마나 큰 즐거움을 주는지 알았습니다. 그때부터 목표는 하나, 누군가의 인생게임을 만드는 것입니다.</p>
+          <p class="reveal">넥슨 바람의나라 사업PM으로 SQC 업무를 하며 유저 입장에서 낸 거래소 UI 개선안이 실제 게임에 반영되는 것을 봤습니다. 게임의 본질을 알고 싶어 기획을 배웠고, Unity 부트캠프에서 4인 팀의 유일한 기획자로 8주 만에 게임을 완성했습니다.</p>
+          <p class="reveal">스팀 출시를 목표로 인디 팀을 꾸려 판교에서 유저 플레이테스트를 열었고, 개발자들이 떠난 뒤에는 AI 코딩 도구로 2주 동안 혼자 개발을 이어 갔습니다. 그 뒤 800시간의 AI 교육 과정을 거치며 AI를 제대로 익혔고, 이제 기획·개발·AI 경험을 사업PM의 자리에서 쓰려 합니다.</p>
+          <ul class="history reveal" aria-label="이력">
+            <li><span>2017–2025</span> 부산대학교 식품자원경제학과 · 핀테크 융합전공</li>
+            <li><span>2025</span> 스파르타 내일배움캠프 게임개발 (1,080시간) · Unity·C# 로그라이트 게임 1인 기획</li>
+            <li><span>2026.07–11</span> 코디세이 AI 네이티브 과정 수료, 대전 (800시간) · 생성형 AI·노코드 자동화·API·웹 서비스</li>
+            <li><span>2026.08</span> AICE Basic 취득 (KT·한국경제신문 주관, 100점)</li>
+          </ul>
         </div>
         <div class="slot slot-photo">
-          <img src="images/profile.webp" width="460" height="460" data-photo alt="주황색 배경에서 불을 뿜는 초록색 도트 드래곤. Drako_Dev의 프로필 그림">
+          <img src="images/profile.webp" width="460" height="460" data-photo alt="갈색 배경에서 불을 뿜는 노란 도트 드래곤. 두승현의 프로필 그림">
         </div>
       </div>
     </section>
@@ -79,43 +74,48 @@
     <section class="scene" id="skills" data-scene="skills" aria-labelledby="skills-title">
       <div class="container split split-wide">
         <div class="split-text">
-          <h2 id="skills-title" class="reveal">기술</h2>
+          <h2 id="skills-title" class="reveal">역량</h2>
+          <p class="section-lead reveal">넷마블 사업PM 자격요건 네 가지에 하나씩 답합니다.</p>
           <ul class="skill-list" id="skill-list">
             <li class="reveal" data-skill="game">
-              <h3><button type="button" aria-pressed="true">게임</button></h3>
+              <h3><button type="button" aria-pressed="true">게임 이해</button></h3>
               <div>
-                <p>팀 TextRPG와 메타버스 과제를 만들었습니다.</p>
-                <ul class="tags"><li>C#</li><li>Unity</li></ul>
+                <p class="jd">국내외 게임 및 게임 시장에 대한 관심과 이해</p>
+                <p>넥슨 바람의나라 SQC에서 낸 거래소 UI 개선안이 실제 게임에 반영됐습니다. 서브컬처 수집형 RPG와 MMORPG를 분석해 개선안을 냈고, 로그라이트 게임을 기획해 만드는 쪽도 겪어 봤습니다.</p>
+                <ul class="tags"><li>넥슨 SQC</li><li>블루 아카이브</li><li>검은사막M</li><li>로그라이트 기획</li></ul>
               </div>
             </li>
             <li class="reveal" data-skill="data">
-              <h3><button type="button" aria-pressed="false">데이터</button></h3>
+              <h3><button type="button" aria-pressed="false">분석 · 소통</button></h3>
               <div>
-                <p>메이플스토리 랭킹과 대전 상권 데이터를 분석했습니다.</p>
-                <ul class="tags"><li>Python</li><li>Jupyter Notebook</li></ul>
-              </div>
-            </li>
-            <li class="reveal" data-skill="web">
-              <h3><button type="button" aria-pressed="false">웹</button></h3>
-              <div>
-                <p>프레임워크 없이 화면을 만들고, API를 붙여 배포했습니다.</p>
-                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>FastAPI</li><li>Firestore</li><li>Vercel</li></ul>
+                <p class="jd">분석적 사고와 원활한 커뮤니케이션 역량</p>
+                <p>게임톤 제4기 사업PM으로 무리한 홍보 일정을 WBS로 짚고, 대안과 리스크를 함께 내밀어 마케터가 스스로 고르게 했습니다. 홍보를 기한 안에 마쳤고 팀은 특별상을 받았습니다.</p>
+                <ul class="tags"><li>게임톤 특별상</li><li>WBS</li><li>Python</li><li>공공데이터</li></ul>
               </div>
             </li>
             <li class="reveal" data-skill="ai">
-              <h3><button type="button" aria-pressed="false">AI 자동화</button></h3>
+              <h3><button type="button" aria-pressed="false">AI 활용</button></h3>
               <div>
-                <p>반복하는 일을 스킬과 노코드 워크플로로 옮겼습니다.</p>
-                <ul class="tags"><li>Claude Code</li><li>OpenAI API</li><li>Make</li><li>Zapier</li></ul>
+                <p class="jd">AI 도구를 업무와 학습에 적극적으로 활용 · 우대: 업무 자동화</p>
+                <p>Claude Code로 대전 상권분석 AI 에이전트를 만들어 KBS 인터뷰를 했고, 매일 손으로 하던 시황 확인은 Make와 Claude API로 자동화했습니다.</p>
+                <ul class="tags"><li>KBS 인터뷰</li><li>Claude Code</li><li>Make</li><li>Claude API</li></ul>
+              </div>
+            </li>
+            <li class="reveal" data-skill="web">
+              <h3><button type="button" aria-pressed="false">빠른 학습</button></h3>
+              <div>
+                <p class="jd">새로운 지식을 빠르게 익히고 적용하는 학습 역량</p>
+                <p>개발 비전공으로 시작해 C#·Unity 게임 기획, 데이터 분석, 웹 서비스 배포, AI 자동화까지 2년 안에 직접 해 봤습니다.</p>
+                <ul class="tags"><li>C#</li><li>Unity</li><li>JavaScript</li><li>FastAPI</li><li>Vercel</li></ul>
               </div>
             </li>
           </ul>
         </div>
         <div class="slot slot-stack" id="skill-slot">
-          <img class="active" data-skill="game" src="images/scene-game.png" width="48" height="44" alt="초록색 게임 패드 도트 그림">
-          <img data-skill="data" src="images/scene-data.png" width="48" height="44" alt="오르는 막대그래프 도트 그림">
-          <img data-skill="web" src="images/scene-web.png" width="48" height="44" alt="웹 브라우저 창 도트 그림">
-          <img data-skill="ai" src="images/scene-ai.png" width="48" height="44" alt="불꽃이 떠오르는 주문서 도트 그림">
+          <img class="active" data-skill="game" src="images/skill-game.png" width="48" height="44" alt="노란 게임 패드 도트 그림">
+          <img data-skill="data" src="images/skill-data.png" width="48" height="44" alt="집게판에 꽂은 WBS 일정표 도트 그림">
+          <img data-skill="ai" src="images/skill-ai.png" width="48" height="44" alt="명령어를 치는 터미널 창과 대화 말풍선 도트 그림">
+          <img data-skill="web" src="images/skill-web.png" width="48" height="44" alt="책갈피를 끼운 책 더미 도트 그림">
         </div>
       </div>
     </section>
@@ -123,62 +123,161 @@
     <section id="projects" aria-labelledby="projects-title">
       <div class="container projects-head">
         <h2 id="projects-title" class="reveal">프로젝트</h2>
+        <p class="section-lead reveal">사업PM 주요 업무와 이어지는 작업만 골랐습니다. 그림을 누르면 크게 볼 수 있습니다.</p>
       </div>
+
+      <article class="scene work" data-scene="ba">
+        <div class="container split">
+          <div class="split-text">
+            <p class="jd reveal">경쟁 게임 분석 · 콘텐츠 구조</p>
+            <h3 class="work-title reveal">블루 아카이브 콘텐츠 분석</h3>
+            <p class="reveal">캐릭터를 모으고 키우게 만드는 재화·콘텐츠 순환 구조를 분석했습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>서브컬처 수집형 RPG가 유저를 계속 모으고 키우게 만드는 장치를 이해하려고</dd></div>
+              <div><dt>인사이트</dt><dd>성능은 경쟁 콘텐츠로, 매력은 애착 시스템으로 보여 주며 수집 동기를 만들고, 과금은 「성장 속도」를 파는 구조입니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>서브컬처 수집형 RPG</li><li>콘텐츠 순환 구조</li><li>재화 분석</li><li>리텐션</li></ul>
+            <p class="work-links reveal">
+              <a class="button button-primary" href="https://drive.google.com/file/d/1u_c13p6mscl9jMjjGW51wY2HHVGvBFC1/view" target="_blank" rel="noopener">분석서 전체 보기 (PDF)</a>
+            </p>
+          </div>
+          <figure class="shot">
+            <a href="images/work/ba-11.webp" target="_blank" rel="noopener"><img src="images/work/ba-11.webp" width="1280" height="720" loading="lazy" alt="분석서 11쪽. AP를 충전한 유저와 안 한 유저의 하루 AP 수급량과 레벨 도달 기간을 비교한 그래프와 표"></a>
+            <div class="shot-row">
+              <a href="images/work/ba-08.webp" target="_blank" rel="noopener"><img src="images/work/ba-08.webp" width="1280" height="720" loading="lazy" alt="분석서 8쪽. 경쟁·육성 콘텐츠와 애착형성 시스템이 캐릭터 수집·육성으로 이어지는 연계 구조도"></a>
+              <a href="images/work/ba-01.webp" target="_blank" rel="noopener"><img src="images/work/ba-01.webp" width="1280" height="720" loading="lazy" alt="분석서 표지. 블루 아카이브 게임 콘텐츠 분석, 지원자 두승현"></a>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="scene work" data-scene="bdm">
+        <div class="container split split-flip">
+          <div class="split-text">
+            <p class="jd reveal">유저 피드백 분석 · 개선안 도출</p>
+            <h3 class="work-title reveal">검은사막M 분석과 제안</h3>
+            <p class="reveal">45시간 직접 플레이한 뒤 매출·BM·커뮤니티를 분석하고, 신규·복귀 유저를 위한 개선안을 냈습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>오래된 MMORPG에서 신규·복귀 유저가 왜 떠나는지 찾고 붙잡을 방법을 내려고</dd></div>
+              <div><dt>인사이트</dt><dd>보상을 더 주는 지원 이벤트만으로는 복잡한 시스템의 벽을 못 넘습니다. 그래서 직접 해 보며 배우는 흑정령 챌린지를 제안했습니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>MMORPG</li><li>BM 분석</li><li>커뮤니티 분석</li><li>개선 제안</li></ul>
+            <p class="work-links reveal">
+              <a class="button button-primary" href="https://drive.google.com/file/d/1zZ9WQyPQPbJ5iOaJYVx7UPE2o3fKL79F/view" target="_blank" rel="noopener">분석서 전체 보기 (PDF)</a>
+            </p>
+          </div>
+          <figure class="shot">
+            <a href="images/work/bdm-23.webp" target="_blank" rel="noopener"><img src="images/work/bdm-23.webp" width="1280" height="720" loading="lazy" alt="분석서 23쪽. 최상위 과금층 베스트셀러에서 요정 관련 상품 비중이 11월 2일 20%에서 11월 10일 50%로 늘었다는 표"></a>
+            <div class="shot-row">
+              <a href="images/work/bdm-45.webp" target="_blank" rel="noopener"><img src="images/work/bdm-45.webp" width="1280" height="720" loading="lazy" alt="분석서 45쪽. 건의 게시판 119건 중 콘텐츠 개선 건의 30%, 그중 요정 관련 45%를 보여 주는 원그래프"></a>
+              <a href="images/work/bdm-51.webp" target="_blank" rel="noopener"><img src="images/work/bdm-51.webp" width="1280" height="720" loading="lazy" alt="분석서 51쪽. 신규·복귀 유저를 위한 흑정령 챌린지 제안"></a>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="scene work" data-scene="witch">
+        <div class="container split">
+          <div class="split-text">
+            <p class="jd reveal">팀 프로젝트 · 1인 기획</p>
+            <h3 class="work-title reveal">Witch Dies 기획</h3>
+            <p class="reveal">Unity 부트캠프 4인 팀의 유일한 기획자로, 8주 만에 게임을 완성했습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>내 손으로 내 게임을 만들고 싶다는 마음에서 게임 개발에 도전했습니다</dd></div>
+              <div><dt>인사이트</dt><dd>개발에만 열중하면 유저의 시야를 놓치기 쉽다는 것을 유저 테스트에서 직접 느꼈습니다. 시장에서 유저를 설득하려면 사업PM이 유저의 시야로 건전한 피드백을 드려야 합니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>로그라이트</li><li>시스템 기획</li><li>UI 기획</li></ul>
+            <p class="work-links reveal">
+              <a class="button button-primary" href="https://sunset-drive-bcb.notion.site/2c4a35d29c4f8037b215d2d64b1966c8" target="_blank" rel="noopener">주사위 덱 기획서</a>
+              <a class="button" href="https://sunset-drive-bcb.notion.site/315a35d29c4f8044bf11e19d2cebaca8" target="_blank" rel="noopener">리롤 시스템</a>            </p>
+          </div>
+          <figure class="shot">
+            <a href="images/work/wd-game.webp" target="_blank" rel="noopener"><img src="images/work/wd-game.webp" width="720" height="405" loading="lazy" alt="팀이 Unity로 만든 실제 게임 Witch Dies의 전투 화면. 왼쪽에 최종 데미지·곱셈 칸·유물·소모품 칸이 있고, 1턴 전투 준비 뒤 마녀와 기사가 맞선다"></a>
+            <figcaption>기획이 들어간 실제 게임 「Witch Dies」. 아래는 같은 화면을 그린 기획서 시안과 흐름도입니다.</figcaption>
+            <div class="shot-row">
+              <a href="images/work/wd-ui.webp" target="_blank" rel="noopener"><img src="images/work/wd-ui.webp" width="577" height="293" loading="lazy" alt="주사위 덱 기획서의 전투 UI 시안. 최종 데미지와 곱셈 칸, 주사위 5개, 족보·리롤 버튼"></a>
+              <a href="images/work/wd-flow.webp" target="_blank" rel="noopener"><img src="images/work/wd-flow.webp" width="700" height="710" loading="lazy" alt="주사위 덱 플로우 차트. 남은 덱이 5개보다 적으면 소모 덱을 섞어 충전하고 부족한 만큼 추가로 뽑는 흐름"></a>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="scene work" data-scene="make">
+        <div class="container split split-flip">
+          <div class="split-text">
+            <p class="jd reveal">AI 활용 · 업무 자동화</p>
+            <h3 class="work-title reveal">시황 요약 자동화</h3>
+            <p class="reveal">매일 손으로 확인하던 증시 수급을 Make와 Claude가 모아 요약해 Slack으로 보내게 했습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>매일 반복하는 작업을 자동화해 시간을 아끼려고</dd></div>
+              <div><dt>인사이트</dt><dd>AI 환각으로 숫자가 틀리는 부작용을 막고 신뢰성을 높이려고, 숫자는 Make로 직접 계산하고 문장 작성만 Claude API에 맡겼습니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>Make</li><li>Zapier</li><li>Claude API</li><li>Google Sheets</li><li>Slack</li></ul>
+            <p class="work-links reveal">
+              <a class="button button-primary" href="https://github.com/Frost0313z/codyssey-nocode-automation" target="_blank" rel="noopener">설명 읽기</a>
+              <a class="button" href="https://eu1.make.com/public/shared-scenario/QLJBRoePSjK/make-%EC%BD%94%EC%8A%A4%ED%94%BC%EC%8B%9C%ED%99%A9-%ED%86%A0%EC%8A%A4api" target="_blank" rel="noopener">Make 시나리오 보기</a>
+            </p>
+          </div>
+          <figure class="shot">
+            <a href="images/work/make-slack.webp" target="_blank" rel="noopener"><img src="images/work/make-slack.webp" width="922" height="352" loading="lazy" alt="Slack에 도착한 자동 시황 메시지. 연속 순매수 신호 감지, AI가 쓴 한 줄 시황, 외국인·기관·개인 수급과 환율"></a>
+            <a href="images/work/make-canvas.webp" target="_blank" rel="noopener"><img src="images/work/make-canvas.webp" width="1280" height="341" loading="lazy" alt="Make 시나리오 전체. 토큰 발급, 수급·환율 조회, 연속일수 계산, Claude 요약, Router 분기, Slack 발송으로 이어지는 모듈들"></a>
+          </figure>
+        </div>
+      </article>
 
       <article class="scene work" data-scene="city">
         <div class="container split">
           <div class="split-text">
-            <h3 class="work-title reveal">대전 상권분석 매니저</h3>
-            <p class="reveal">대전 82개 행정동의 등록 업소 수를 3D 지도로 보여 줍니다. 숫자를 읽는 법과 데이터의 한계까지 함께 설명합니다.</p>
-            <ul class="tags reveal"><li>JavaScript</li><li>FastAPI</li><li>Firestore</li><li>OpenAI API</li></ul>
+            <p class="jd reveal">데이터 분석 · 인사이트 도출</p>
+            <h3 class="work-title reveal">대전 상권 분석과 AI 매니저</h3>
+            <p class="reveal">대전 82개 행정동 상권을 공공데이터로 분석하고, 숫자의 뜻과 한계까지 설명하는 AI 서비스로 배포했습니다. 이 도구로 <a href="https://www.youtube.com/watch?v=iJ42ZeAVOn4" target="_blank" rel="noopener">KBS대전 뉴스</a>에 인터뷰가 나갔습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>자영업자가 데이터를 보고 어디에 창업할지 스스로 판단하도록 도우려고</dd></div>
+              <div><dt>인사이트</dt><dd>동종 업종의 가게가 적은 곳이 유리하다는 가설과 달리 가게가 많은 중앙동이 오히려 폐업률이 낮았고, 그 이유는 현지인에게 물어야 알 수 있었습니다. AI는 데이터를 보기 쉽게 만들어도, 그걸 해석하고 판단하는 것은 여전히 인간의 영역입니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>Python</li><li>공공데이터</li><li>OpenAI API</li><li>FastAPI</li><li>Firestore</li></ul>
             <p class="work-links reveal">
               <a class="button button-primary" href="https://frontend-lovat-rho-rea8xhh8wq.vercel.app" target="_blank" rel="noopener">서비스 열기</a>
-              <a class="button" href="https://github.com/Frost0313z/codyssey-my-data-assistant" target="_blank" rel="noopener">코드 보기</a>
+              <a class="button" href="https://frost0313z.github.io/daejeon-commercial-analysis/" target="_blank" rel="noopener">대시보드 보기</a>
+              <a class="button" href="https://github.com/Frost0313z/daejeon-commercial-analysis/blob/main/REPORT.md" target="_blank" rel="noopener">분석 리포트</a>
             </p>
           </div>
-          <div class="slot"><img src="images/scene-city.png" width="48" height="44" alt="막대 건물이 솟은 대전 상권 지도 도트 그림"></div>
+          <figure class="shot">
+            <a href="images/work/city-ai.webp" target="_blank" rel="noopener"><img src="images/work/city-ai.webp" width="1280" height="800" loading="lazy" alt="대전 상권분석 매니저 화면. 서구 둔산1동의 인구 1,000명당 업소 131.4개를 지도에 보여 주고, 오른쪽 AI가 읽는 법과 한계를 답한다"></a>
+            <div class="shot-row">
+              <a href="images/work/city-turnover.webp" target="_blank" rel="noopener"><img src="images/work/city-turnover.webp" width="1280" height="919" loading="lazy" alt="행정동 점포 교체율 산점도와 교체율 설명 말풍선"></a>
+              <a href="https://www.youtube.com/watch?v=iJ42ZeAVOn4" target="_blank" rel="noopener"><img src="images/work/city-kbs.webp" width="1280" height="720" loading="lazy" alt="KBS대전 뉴스 「학비 무료에 장학금까지… ‘AI 사관학교’ 문 열었다」(2026.10.28). 누르면 유튜브에서 영상이 열린다"></a>
+            </div>
+          </figure>
         </div>
       </article>
 
       <article class="scene work" data-scene="fridge">
         <div class="container split split-flip">
           <div class="split-text">
+            <p class="jd reveal">바이브 코딩 · AI 서비스</p>
             <h3 class="work-title reveal">있는대로</h3>
-            <p class="reveal">냉장고에 있는 재료로 만들 수 있는 요리를 먼저 보여 주고, 부족한 것만 사도록 돕습니다. 혼자 살며 요리하는 사람을 위해 만들었습니다.</p>
-            <ul class="tags reveal"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Vercel</li></ul>
+            <p class="reveal">냉장고에 있는 재료로 만들 수 있는 요리를 먼저 보여 주고, 부족한 재료만 장보기 목록으로 정리하는 서비스를 AI와 함께 만들어 배포했습니다.</p>
+            <dl class="points reveal">
+              <div><dt>의도</dt><dd>자취하며 냉장고 재료를 잊고 결국 배달을 시키는 문제를 풀려고</dd></div>
+              <div><dt>인사이트</dt><dd>추천을 많이 보여 주기보다 '지금 있는 걸로 해먹기'와 '사서 해먹기'로 목적을 먼저 나눠 고르게 했습니다. 무엇을 원하는지는 유저가 이미 알고 있기 때문입니다</dd></div>
+            </dl>
+            <ul class="tags reveal"><li>바이브 코딩</li><li>OpenAI API</li><li>JavaScript</li><li>Python</li><li>Vercel</li></ul>
             <p class="work-links reveal">
               <a class="button button-primary" href="https://fridge-chef-gamma.vercel.app" target="_blank" rel="noopener">서비스 열기</a>
-              <a class="button" href="https://github.com/Frost0313z/codyssey-fridge-chef" target="_blank" rel="noopener">코드 보기</a>
+              <a class="button" href="https://github.com/Frost0313z/codyssey-fridge-chef" target="_blank" rel="noopener">설명 읽기</a>
             </p>
           </div>
-          <div class="slot"><img src="images/scene-fridge.png" width="48" height="44" alt="문이 열려 재료가 보이는 냉장고 도트 그림"></div>
+          <figure class="shot">
+            <a href="images/work/fc-recipe.webp" target="_blank" rel="noopener"><img src="images/work/fc-recipe.webp" width="1280" height="830" loading="lazy" alt="있는대로의 레시피 추천 화면. 지금 있는 재료로 바로 만들 수 있는 계란찜·달걀찜·갓김치볶음 카드에 지금 바로 가능 배지가 붙어 있다"></a>
+            <div class="shot-row">
+              <a href="images/work/fc-home.webp" target="_blank" rel="noopener"><img src="images/work/fc-home.webp" width="900" height="577" loading="lazy" alt="있는대로 첫 화면. 냉장고에 있는 대로, 오늘 한끼 완성이라는 문구와 이용 방법 3단계"></a>
+              <a href="images/work/fc-pantry.webp" target="_blank" rel="noopener"><img src="images/work/fc-pantry.webp" width="600" height="769" loading="lazy" alt="있는대로 모바일 냉장고 화면. 재료 칩과 기본 재료 카드"></a>
+            </div>
+          </figure>
         </div>
       </article>
 
-      <article class="scene work" data-scene="hurdle">
-        <div class="container split">
-          <div class="split-text">
-            <h3 class="work-title reveal">260 허들 돌파율</h3>
-            <p class="reveal">메이플스토리 캐릭터가 레벨 260 앞에서 자라고 멈추는 모습을 넥슨 오픈 API 랭킹으로 분석했습니다. 꾸준히 오르던 캐릭터 300명 가운데 35일 안에 260에 닿은 것은 18%였습니다.</p>
-            <ul class="tags reveal"><li>Python</li><li>Jupyter Notebook</li><li>넥슨 오픈 API</li></ul>
-            <p class="work-links reveal">
-              <a class="button button-primary" href="https://github.com/Frost0313z/codyssey-maplestory-260-analysis/blob/main/REPORT.md" target="_blank" rel="noopener">리포트 읽기</a>
-              <a class="button" href="https://github.com/Frost0313z/codyssey-maplestory-260-analysis" target="_blank" rel="noopener">코드 보기</a>
-            </p>
-          </div>
-          <div class="slot"><img src="images/scene-hurdle.png" width="48" height="44" alt="숫자 260이 위에 떠 있는 허들 도트 그림"></div>
-        </div>
-      </article>
-
-      <div class="scene repos" data-scene="repos">
-        <div class="container">
-          <h3 class="repos-title reveal">GitHub 저장소 전체</h3>
-          <p class="section-lead reveal">공개한 저장소를 최근에 작업한 순서로 보여 줍니다.</p>
-          <div class="filters" id="project-filters" role="group" aria-label="언어로 거르기"></div>
-          <div class="project-status" id="project-status" role="status"></div>
-          <div class="project-grid" id="project-list"></div>
-        </div>
-      </div>
     </section>
 
     <section class="scene contact" id="contact" data-scene="contact" aria-labelledby="contact-title">
@@ -186,47 +285,32 @@
         <h2 id="contact-title" class="reveal">연락하기</h2>
         <ul class="contact-links">
           <li class="reveal">
+            <a href="mailto:msong5000@naver.com"><strong>Email</strong> <span>msong5000@naver.com</span></a>
+          </li>
+          <li class="reveal">
             <a href="https://github.com/Frost0313z" target="_blank" rel="noopener"><strong>GitHub</strong> <span>github.com/Frost0313z</span></a>
           </li>
           <li class="reveal">
             <a href="https://www.linkedin.com/in/seunghyeondu/" target="_blank" rel="noopener"><strong>LinkedIn</strong> <span>in/seunghyeondu</span></a>
           </li>
         </ul>
-        <form class="contact-form reveal" id="contact-form" aria-label="문의 남기기" novalidate>
-          <div class="field">
-            <label for="name">이름</label>
-            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
-            <p class="field-error" id="name-error"></p>
-          </div>
-          <div class="field">
-            <label for="email">이메일</label>
-            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
-            <p class="field-error" id="email-error"></p>
-          </div>
-          <div class="field field-wide">
-            <label for="message">메시지</label>
-            <textarea id="message" name="message" rows="2" required aria-describedby="message-error"></textarea>
-            <p class="field-error" id="message-error"></p>
-          </div>
-          <button class="button button-primary" type="submit">보내기</button>
-          <p class="form-success field-wide" id="form-success" role="status"></p>
-        </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><a class="logo" href="#hero">Drako_Dev</a> <span>© 2026</span></p>
+      <p><a class="logo" href="#hero">두승현</a> <span>© 2026</span></p>
       <ul>
         <li><a href="#about">소개</a></li>
-        <li><a href="#skills">기술</a></li>
+        <li><a href="#skills">역량</a></li>
         <li><a href="#projects">프로젝트</a></li>
       </ul>
       <ul>
         <li><a href="https://github.com/Frost0313z" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/seunghyeondu/" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
+      <p class="font-credit">이 사이트에는 넷마블에서 제공한 넷마블체가 적용되어 있습니다.</p>
     </div>
     <div class="hearth" id="hearth"></div>
   </footer>
